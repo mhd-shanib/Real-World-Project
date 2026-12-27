@@ -1,4 +1,4 @@
-# Real-World-Project
+<img width="635" height="395" alt="Screenshot 2026-12-27 203920" src="https://github.com/user-attachments/assets/d253acd6-aedd-468b-abf3-1cb81df87998" /># Real-World-Project
 # Project – Mathrubhumi Employee Insights Dashboard
 
 ## Project Overview
@@ -27,7 +27,8 @@ It contains two interactive dashboard pages designed to help understand employee
 
 ### Dashboard Image
 
-![People Analytics dashboard](images/people-analytics.png)
+<img width="635" height="395" alt="Screenshot 2026-12-27 203920" src="https://github.com/user-attachments/assets/7205bc5c-ca96-405e-a6fa-9f7a15b77bad" />
+
 
 ## Dashboard 2 – Workforce Engagement
 
@@ -47,7 +48,8 @@ It contains two interactive dashboard pages designed to help understand employee
 
 ### Dashboard Image
 
-![Workforce Engagement dashboard](images/workforce-engagement.png)
+<img width="635" height="399" alt="Screenshot 2026-12-27 203934" src="https://github.com/user-attachments/assets/fe141444-7749-4ea0-949b-457c6963507c" />
+
 
 ## Tools & Technologies
 

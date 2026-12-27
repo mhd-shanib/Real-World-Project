@@ -1,4 +1,4 @@
-<img width="635" height="395" alt="Screenshot 2026-12-27 203920" src="https://github.com/user-attachments/assets/d253acd6-aedd-468b-abf3-1cb81df87998" /># Real-World-Project
+# Real-World-Project
 # Project – Mathrubhumi Employee Insights Dashboard
 
 ## Project Overview
